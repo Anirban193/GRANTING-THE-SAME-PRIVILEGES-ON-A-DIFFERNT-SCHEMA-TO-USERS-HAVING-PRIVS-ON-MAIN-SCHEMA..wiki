@@ -34,6 +34,117 @@
 <img width="1034" height="274" alt="image" src="https://github.com/user-attachments/assets/fb2d9d46-bb37-480f-9d57-f63eb470d6f0" />
 <img width="1245" height="515" alt="image" src="https://github.com/user-attachments/assets/1d2bda93-4280-46c7-8ea4-e726a49f6378" />
 
-**### **### 1. EMPLOYEE — 10 records****
+ **### 1. EMPLOYEE — 10 records**
 <img width="1307" height="520" alt="image" src="https://github.com/user-attachments/assets/636c780f-955c-4887-8d00-92c2eef07684" />
 <img width="1144" height="546" alt="image" src="https://github.com/user-attachments/assets/694237e2-0d49-4780-9f10-2dfc25486644" />
+<img width="1318" height="547" alt="image" src="https://github.com/user-attachments/assets/eafe8505-73ea-47b8-964b-7eb46d782e89" />
+
+**### 1. EMP_HISTORY — 10 records**
+<img width="1217" height="546" alt="image" src="https://github.com/user-attachments/assets/5e7ae156-6415-44a0-b79d-22962453b780" />
+<img width="1121" height="529" alt="image" src="https://github.com/user-attachments/assets/a4865679-8574-4c96-82cc-05ff340c0999" />
+<img width="1286" height="542" alt="image" src="https://github.com/user-attachments/assets/88aadba2-a0c3-434f-a213-fbea134dd4ce" />
+
+**# PART C — Creating views**
+<img width="1268" height="483" alt="image" src="https://github.com/user-attachments/assets/21176142-8852-4e24-9e04-15552583f20a" />
+**## Checking the objects**
+<img width="570" height="87" alt="image" src="https://github.com/user-attachments/assets/8bf3733e-58bd-4ff4-b2dc-50f89e0910dd" />
+<img width="1261" height="447" alt="image" src="https://github.com/user-attachments/assets/1391143d-845a-40e4-8c13-91501008c6e2" />
+
+**# PART D — Creating the users**
+<img width="593" height="128" alt="image" src="https://github.com/user-attachments/assets/b4618762-aba3-4017-966c-5002d72ecd01" />
+<img width="1034" height="483" alt="image" src="https://github.com/user-attachments/assets/2834c4e5-639e-40e9-a79a-9bc744a2fd7b" />
+<img width="956" height="516" alt="image" src="https://github.com/user-attachments/assets/b8afe21a-821b-49f4-94ad-8d2ba6bfca42" />
+
+**## Grant login privileges to the created users:**
+<img width="951" height="387" alt="image" src="https://github.com/user-attachments/assets/0f854e31-12e7-44c7-bd02-d57066c8b590" />
+<img width="1139" height="543" alt="image" src="https://github.com/user-attachments/assets/5176f9bf-0cf2-4c8e-a284-f80ab3682496" />
+
+**# PART E — Grant privileges on ISM_ADMIN**
+**## Creating a role for granting the privileges:**
+<img width="786" height="134" alt="image" src="https://github.com/user-attachments/assets/1cdd1a1c-796f-4fd6-a468-a90c1dcc00e5" />
+
+**### Granting the ISM_ADMIN object privileges to the role:**
+<img width="1190" height="487" alt="image" src="https://github.com/user-attachments/assets/aae1672f-9b29-4ebf-af6d-f24630dc3076" />
+<img width="1219" height="484" alt="image" src="https://github.com/user-attachments/assets/cce4080a-9c87-47d4-a45b-8c4d9ac5a05d" />
+
+**### Granting the role to all users:**
+<img width="836" height="280" alt="image" src="https://github.com/user-attachments/assets/63d7f135-fa73-46bd-bb35-4c1a1e7ea752" />
+<img width="1019" height="517" alt="image" src="https://github.com/user-attachments/assets/9e551926-15dd-4806-9530-a342ea3d0b73" />
+
+
+**# PART F — CREATING THE SHA_ADMIN SCHEMA**
+<img width="1292" height="98" alt="image" src="https://github.com/user-attachments/assets/8ac4edf4-91f3-412d-9660-5de430b1f4ae" />
+
+**## Granting privileges to sha_admin user: **
+<img width="1135" height="142" alt="image" src="https://github.com/user-attachments/assets/e5798ff9-bae7-4199-b8f4-8b3eeb597da4" />
+<img width="1061" height="133" alt="image" src="https://github.com/user-attachments/assets/995dab03-a204-441c-b1cd-19020f12346c" />
+
+**# PART G — Creating the same objects in SHA_ADMIN:**
+<img width="818" height="125" alt="image" src="https://github.com/user-attachments/assets/380cd856-4025-47c5-915d-9877fac69b06" />
+<img width="1302" height="486" alt="image" src="https://github.com/user-attachments/assets/cfcdeb3e-87d0-4621-a432-18278c28bad3" />
+<img width="1216" height="476" alt="image" src="https://github.com/user-attachments/assets/3223341d-b237-4c34-ad57-597921a60f8a" />
+
+**### Inserting sample data:**
+<img width="992" height="310" alt="image" src="https://github.com/user-attachments/assets/d5210424-6c3c-4a3c-8d75-8a96518acb8a" />
+**## 1. SHA_ADMIN.DEPARTMENT — 10 records**
+<img width="968" height="459" alt="image" src="https://github.com/user-attachments/assets/90499769-7b90-4da9-b9a6-3b2416b7c6e4" />
+<img width="1051" height="523" alt="image" src="https://github.com/user-attachments/assets/8eee55c5-0640-4517-90c4-11ee4944569c" />
+<img width="867" height="528" alt="image" src="https://github.com/user-attachments/assets/ea87c463-e225-4b4a-ae3a-1b776fa72e14" />
+
+**## 2. SHA_ADMIN.EMPLOYEE — 10 records**
+<img width="1193" height="516" alt="image" src="https://github.com/user-attachments/assets/22929cae-99d9-407b-8e7d-6df870150f96" />
+<img width="1109" height="510" alt="image" src="https://github.com/user-attachments/assets/ae34dba2-24a8-4eca-8b59-132dddce28a5" />
+<img width="757" height="524" alt="image" src="https://github.com/user-attachments/assets/9eee98fd-16cf-49c0-8b1c-a09653a8ef5e" />
+
+**## 3. SHA_ADMIN.EMP_HISTORY — 10 records**
+<img width="1117" height="483" alt="image" src="https://github.com/user-attachments/assets/2c0c4c92-5c40-4012-a49a-436cc4ad366d" />
+<img width="1261" height="542" alt="image" src="https://github.com/user-attachments/assets/5ad8b887-9a44-4568-aff1-a963543004a9" />
+<img width="1122" height="541" alt="image" src="https://github.com/user-attachments/assets/1e437038-3edb-456b-86c2-d5e913dad465" />
+
+**## Now verifying SHA_ADMIN**
+**### Department**
+<img width="660" height="82" alt="image" src="https://github.com/user-attachments/assets/a2769d52-6974-4804-878a-5c898c292615" />
+<img width="883" height="458" alt="image" src="https://github.com/user-attachments/assets/9ff3b2bc-f74b-4154-8408-fe686b11e8b4" />
+
+**### Employee**
+<img width="695" height="97" alt="image" src="https://github.com/user-attachments/assets/bd727439-6d16-48df-b631-d912bdb0d5d2" />
+<img width="1175" height="344" alt="image" src="https://github.com/user-attachments/assets/900746e4-b721-43ff-bc11-d679e0df17cf" />
+
+**### Employee history**
+<img width="1117" height="426" alt="image" src="https://github.com/user-attachments/assets/ccafef2a-9542-4f75-95ff-4253570c7b36" />
+
+**# PART H — Verify that both schemas have the same objects**
+**## Final comparison for the objects in two schemas created:**
+<img width="1136" height="534" alt="image" src="https://github.com/user-attachments/assets/fd36ae27-3f18-4cf8-b774-2ceac1c441ba" />
+<img width="1080" height="435" alt="image" src="https://github.com/user-attachments/assets/f9a35e35-9324-4b4b-a17b-228df7ca4ede" />
+<img width="976" height="159" alt="image" src="https://github.com/user-attachments/assets/b642573f-861a-4299-9f43-0eef7480274b" />
+<img width="829" height="437" alt="image" src="https://github.com/user-attachments/assets/8c9c4905-d54e-4104-bdb8-e46b47aeec71" />
+
+**# PART I — Create SHA role**
+<img width="943" height="121" alt="image" src="https://github.com/user-attachments/assets/2fb1c5dc-0226-454d-94fa-059eaa5cd181" />
+
+**## Grant SHA_ADMIN privileges:**
+<img width="1010" height="464" alt="image" src="https://github.com/user-attachments/assets/a135ac57-a044-4652-b010-7c109ec5aa8a" />
+<img width="1081" height="521" alt="image" src="https://github.com/user-attachments/assets/043be7b0-1de5-4116-aeaa-c4b7e1e30832" />
+
+**## Assigning the sha_role to same users**
+<img width="1064" height="523" alt="image" src="https://github.com/user-attachments/assets/ad7c5ad8-bde2-4504-b5a2-e5faedfbb90d" />
+<img width="1269" height="492" alt="image" src="https://github.com/user-attachments/assets/58d62b66-435a-47a0-9ce9-fe69d2601120" />
+
+**## Verifying that both the roles created on the both the schemas are available to all the 10 users:**
+<img width="704" height="127" alt="image" src="https://github.com/user-attachments/assets/df0516d3-bc0b-446e-a25b-8ae27c04cbf2" />
+<img width="935" height="510" alt="image" src="https://github.com/user-attachments/assets/6cb7c00c-9c9a-44c6-b251-7dde138fe3f7" />
+
+**# PART J — Testing by connecting from an user**
+<img width="725" height="138" alt="image" src="https://github.com/user-attachments/assets/c8fd4b22-3c60-43e9-8954-e1fa07839e05" />
+<img width="1082" height="390" alt="image" src="https://github.com/user-attachments/assets/edca86fb-bed6-4556-967a-e7802f42f677" />
+<img width="1136" height="409" alt="image" src="https://github.com/user-attachments/assets/8b4b75c3-18af-424f-9b16-e5b2c64a9e01" />
+
+**## Testing the DML:**
+<img width="804" height="251" alt="image" src="https://github.com/user-attachments/assets/91a1380b-8a0c-4c9d-bd2c-42fd772043aa" />
+<img width="814" height="267" alt="image" src="https://github.com/user-attachments/assets/6966c8d6-5a21-48d4-86b8-8fe82c1b862e" />
+<img width="985" height="197" alt="image" src="https://github.com/user-attachments/assets/656788df-1fdf-43bf-b70b-6830fc509724" />
+<img width="1053" height="189" alt="image" src="https://github.com/user-attachments/assets/b5792dcf-e5a1-432f-bb7e-ca8d85f32f86" />
+<img width="1070" height="409" alt="image" src="https://github.com/user-attachments/assets/4d8bf07c-269b-4080-a9cf-93f3c3ca0b5a" />
+
+**## Now we can see that all the users connected to PROD database and accessing it has the same privileges on all the objects on both the schemas **
