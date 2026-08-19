@@ -148,3 +148,41 @@
 <img width="1070" height="409" alt="image" src="https://github.com/user-attachments/assets/4d8bf07c-269b-4080-a9cf-93f3c3ca0b5a" />
 
 **## Now we can see that all the users connected to PROD database and accessing it has the same privileges on all the objects on both the schemas **
+
+**# NOW AUTOMATING THE ABOVE JOB PERFORMED WHEN THE NO OF OBJECTS IN THE SCHEMAS ARE VERY HUGE AND THE NUMBER OF USERS ARE ALSO MORE:**
+**## Now suppose ISM_ADMIN actually has 500 objects.**
+**## WE DONT WANT TO TYPE:**
+**## GRANT ...SQL**
+**## 500 TIMES**
+**## SO WE WILL GENERATE AUTOMATED STATEMENTS OF GRANTING THE DML PRIVILEGES BY ORACLE BY SPOOLING THE STATEMENTS IN A SPOOL FILE IN SQL:**
+<img width="1306" height="548" alt="image" src="https://github.com/user-attachments/assets/7c9b5de9-02eb-4f08-ad5a-2765b5af9fef" />
+<img width="1317" height="426" alt="image" src="https://github.com/user-attachments/assets/381c34a1-3261-48e5-bd32-c0acd23caf09" />
+<img width="1314" height="380" alt="image" src="https://github.com/user-attachments/assets/4d2c3da0-598d-44e7-a60c-b78098af21f6" />
+<img width="1283" height="357" alt="image" src="https://github.com/user-attachments/assets/dd4480ba-acff-4519-bb3e-86aaec583022" />
+<img width="1292" height="475" alt="image" src="https://github.com/user-attachments/assets/8ee2bb05-263f-482a-94be-a9eaebb554d8" />
+<img width="1294" height="526" alt="image" src="https://github.com/user-attachments/assets/28143f9f-33f9-4022-888e-75197ce297b4" />
+<img width="1274" height="538" alt="image" src="https://github.com/user-attachments/assets/1e05f883-0369-4a8d-9c77-69147178ed0c" />
+
+**## Executing the generated sql.file**
+<img width="1301" height="467" alt="image" src="https://github.com/user-attachments/assets/6bc7ceb9-ba95-4161-9a18-f438c1697fda" />
+
+**## Automating SHA_ADMIN grants:**
+<img width="1273" height="321" alt="image" src="https://github.com/user-attachments/assets/6417b5df-7836-4ccf-ae2d-6198727f5ab9" />
+<img width="1177" height="302" alt="image" src="https://github.com/user-attachments/assets/f7a64b6d-66fd-426c-a3d7-918685cc4813" />
+<img width="1293" height="495" alt="image" src="https://github.com/user-attachments/assets/2b9e36b1-1da3-4572-83a9-4f72055d5743" />
+<img width="1290" height="536" alt="image" src="https://github.com/user-attachments/assets/d807f461-89ef-4846-aa94-177a24459c04" />
+<img width="1288" height="545" alt="image" src="https://github.com/user-attachments/assets/0427d2a3-b72d-47d1-8584-0781f7ee2369" />
+<img width="1290" height="518" alt="image" src="https://github.com/user-attachments/assets/ea53609c-a1af-4073-8367-fed5558d3533" />
+
+**## Executing the generated sql.file**
+<img width="1295" height="511" alt="image" src="https://github.com/user-attachments/assets/9569074e-7c9f-49ac-ab96-b3cac6f263b8" />
+
+**## Automating granting the roles to 50 users**
+<img width="1316" height="503" alt="image" src="https://github.com/user-attachments/assets/425f0259-f859-4ca9-ae83-92bc4050c31c" />
+<img width="1316" height="512" alt="image" src="https://github.com/user-attachments/assets/73b2be9d-e962-4f2e-ba58-9e56f6a43a7c" />
+<img width="1307" height="497" alt="image" src="https://github.com/user-attachments/assets/f456bd89-5698-4c50-b511-a41a1389e2ae" />
+<img width="1214" height="502" alt="image" src="https://github.com/user-attachments/assets/46d600c9-0cb3-4124-aa04-ffe7aa72d47c" />
+<img width="1300" height="541" alt="image" src="https://github.com/user-attachments/assets/ccd69e07-f8ba-4212-8be0-93bb2cb8ca82" />
+<img width="1301" height="539" alt="image" src="https://github.com/user-attachments/assets/d4f92318-66eb-4879-a468-8ba351815cc5" />
+
+**# NOW WE HAVE SUCCESSFULLY COMPLETED THE AUTOAMTION PART OF THE ABOVE JOB: **
